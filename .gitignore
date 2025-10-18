@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+
+# Python virtualenv
+.venv/
+venv/
+.env
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Cache
+.mypy_cache/
+.pytype/
+pytest_cache/
+
+# Project specific
+sdcard/
+outputs/
